@@ -3,7 +3,7 @@ xsim.dir/
 *.jou
 *.pb
 *.wdb
-.Xil/
+.Xil/git
 *.str
 *.backup.*
 vivado_*.zip
