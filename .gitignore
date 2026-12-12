@@ -1,0 +1,9 @@
+xsim.dir/
+*.log
+*.jou
+*.pb
+*.wdb
+.Xil/
+*.str
+*.backup.*
+vivado_*.zip
